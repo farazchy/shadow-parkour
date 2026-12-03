@@ -1,0 +1,48 @@
+import os
+
+WIDTH, HEIGHT = 1000, 600
+FPS = 60
+TITLE = "Shadow Parkour"
+
+GRAVITY = 0.9
+PLAYER_SPEED = 6.2
+JUMP_POWER = -18.5
+
+GROUND_Y = 500
+WORLD_LENGTH = 20000
+
+CAMERA_LERP = 0.12
+
+COYOTE_MS = 95
+JUMP_BUFFER_MS = 110
+
+SHADOW_DURATION_MS = 5000
+SHADOW_START_CHARGES = 3
+COINS_FOR_EXTRA_SHADOW = 10
+
+DETECTION_MS = 650
+DETECTION_DECAY_MS = 900
+ALERT_THRESHOLD = 0.65
+ALERT_SPEED_MULT = 1.6
+ALERT_VISION_MULT = 1.25
+
+LASER_ON_MS = 900
+LASER_OFF_MS = 700
+
+ATTACK_ACTIVE_MS = 260
+ATTACK_HITBOX_W = 110
+ATTACK_HITBOX_H = 70
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+ASSETS_DIR = os.path.join(BASE_DIR, "assets")
+IMAGES_DIR = os.path.join(ASSETS_DIR, "images")
+
+PLAYER_DIR = os.path.join(IMAGES_DIR, "player")
+ENEMY_DIR = os.path.join(IMAGES_DIR, "enemies")
+BG_DIR = os.path.join(IMAGES_DIR, "background")
+OTHER_DIR = os.path.join(IMAGES_DIR, "other things")
+
+COIN_IMAGE_FILE = "Bonus_4_1.png"
+SHADOW_BONUS_FILE = "Bonus_3_3.png"
+
+CITY_FOLDERS = ["City1", "City2", "City3", "City4"]
